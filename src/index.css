@@ -6,25 +6,33 @@
 }
 
 body{
-    background: #f2f2f2;
+    background: #000000;
 }
 
 .parent{
+    
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
+    justify-content:flex-start;
+    min-width: 100vh;
+    gap:30px ;
     min-height: 100vh;
+    padding : 10px ;
 }
 .card {
     height : 400px ;
-    width : 370px ;
+    width : 400px ;
     border : 1px solid black ;
     border-radius: 20px;
     padding : 20px ;
     background-color: aliceblue;
     border : none ;
     box-shadow: 1px 5px 3px 1px rgba(0, 0, 0, 0.388);
+    display : flex ;
+    
+    flex-direction: column;
+    justify-content: space-between;
+    
 }
 .card .top {
     display: flex;
@@ -54,6 +62,7 @@ body{
 }
 .card .middle {
     padding-top : 25px ;
+    margin-bottom: 80px ;
 }
 .card .middle h2 span{
     font-size: small;
@@ -85,7 +94,8 @@ body{
     border-radius: 10px;
 }
 .card .bottom {
-    padding-top : 100px ;
+    border-top: 1px solid black;
+    padding : 10px ;
 }
 .card .bottom {
     display: flex;
