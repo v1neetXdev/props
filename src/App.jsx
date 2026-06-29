@@ -1,5 +1,7 @@
 import Card from './Component/Card.jsx'
-function app() {
+import Navbar from './Navbar.jsx'
+import Footer from './Footer.jsx'
+function App() {
   const jobs = [
   {
     id: 1,
@@ -112,14 +114,15 @@ function app() {
     location: "Bangalore, India"
   }
 ];
-console.log(jobs);
-
-
   return (
+    <div>
+    <div className = "upperSide">
+      <Navbar />
+    </div>
     <div className="parent" >
       {
-        jobs.map(function(elem){
-          return <Card 
+        jobs.map(function(elem , idx){
+          return <Card key = {idx}
           logo = {elem.brandLogo}
           companyName = {elem.company}
           date = {elem.datePosted}
@@ -128,10 +131,14 @@ console.log(jobs);
           tag2 = {elem.tag2}
           pay = {elem.pay}
           location = {elem.location}
-          /> ;
+          /> 
         })
       }
      </div>
+     <div className = "Lower">
+      <Footer />
+    </div>
+     </div>
   )
 }
-export default app 
+export default App ;

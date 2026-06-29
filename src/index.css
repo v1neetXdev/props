@@ -6,18 +6,68 @@
 }
 
 body{
-    background: #000000;
+    background-color: #ffffff;
+}
+.upperSide {
+    margin : 0 ;
+    padding : 0 ;
+    color : white ;  
+    position:fixed ;
+    display: flex;
+    flex: row;
+    justify-content: space-between;
+}
+.navbar {
+    height : 70px ;
+    width : 100% ;
+    background-color: rgba(240, 248, 255, 0.404);
+    filter: blur(1px);
+    border : 1px solid rgb(0, 0, 0);
+    position:fixed ;
+    top : 4px ;
+    filter: blur(0px);
+    border-radius: 10px ;
+    filter: drop-shadow(100px);
+    filter: brightness(10px);
+    font-weight: bolder;
+    background:rgba(25,45,90,.65);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.15);
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.4),
+    0 0 20px rgba(30,144,255,.25);
+    border-radius:18px;
+    
+}
+.upperSide .navbar .imge img {
+    height : 60px ;
+    width: 60px ;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 5px ;
+    border : 1px solid greenyellow ;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    
+}
+.navbar .imge {
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-evenly; 
+    align-items: center ;
 }
 
 .parent{
-    
     display: flex;
     flex-wrap: wrap;
-    justify-content:flex-start;
+    justify-content:space-evenly;
     min-width: 100vh;
-    gap:30px ;
+    gap:30px;
     min-height: 100vh;
     padding : 10px ;
+    margin: 20px ;
+    margin-top: 100px ;
 }
 .card {
     height : 400px ;
@@ -29,9 +79,21 @@ body{
     border : none ;
     box-shadow: 1px 5px 3px 1px rgba(0, 0, 0, 0.388);
     display : flex ;
-    
     flex-direction: column;
     justify-content: space-between;
+    background: aliceblue;
+    background: aliceblue;
+
+
+    
+
+    border: 1px solid rgba(70, 130, 180, 0.25);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.08),
+        0 4px 12px rgba(30, 144, 255, 0.15);
+
+    border-radius: 18px;
     
 }
 .card .top {
@@ -120,6 +182,33 @@ body{
     margin : 3px ;
     color: rgba(0, 0, 0, 0.354);
     
+}
+.Lower {
+
+    color : rgb(255, 255, 255) ;
+    
+    
+}
+.Lower .footer {
+    height : 150px ;
+    width : 100% ;
+    background-color: rgb(3, 43, 57); 
+}
+.Lower .footer div{
+    display : flex ;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: center;
+    padding : 10px ;
+}
+.Lower .footer h2 {
+ text-align: center;
+ padding : 20px ;
+}
+.Lower .footer h4 {
+ text-align: center;
+ padding : 20px ;
 }
 
 

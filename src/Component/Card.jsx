@@ -1,8 +1,5 @@
 import { IoSaveSharp } from "react-icons/io5";
 function Card(props) {
-   console.log(props.companyName);
-   
-    
     return (
         <div className="card">
         <div className="top">
@@ -28,4 +25,4 @@ function Card(props) {
         </div>
     );
 }
-export  default Card ;
+export default Card ;
